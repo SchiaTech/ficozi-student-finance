@@ -1,7 +1,7 @@
 # ficozi-student-finance
 # FICOZI — Student Cash Flow & Anti-Phishing Prototype
-https://ai.studio/apps/87b8a207-b0be-466a
--9843-bc7574212ddb
+[Launch Live
+ FICOZIApp](https://ai.studio) App](https://ai.studio)
 ## The Problem
 Students often run out of allowance mid-week due to everyday school-gate temptations (street food, milk tea, plaza hangouts) mixing with essential funds for fare and school projects. At the same time, urgent-looking SMS and GCash scams put distracted students at risk.
 
